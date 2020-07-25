@@ -1,4 +1,3 @@
-# Help
 Work in progress.
 
 ## I cannot find my device
